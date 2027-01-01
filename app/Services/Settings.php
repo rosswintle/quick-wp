@@ -16,7 +16,7 @@ class Settings
     protected Valuestore $store;
 
     /**
-     * Constructor - initializes the valueµstore.
+     * Constructor - initializes the value store.
      */
     public function __construct()
     {
@@ -46,7 +46,7 @@ class Settings
     }
 
     /**
-     * Check if a site exists in the index.
+     * Check if a setting exists in the index.
      */
     public function has(string $name): bool
     {
